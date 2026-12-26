@@ -1,0 +1,12 @@
+{
+  "title": "Minimum Reporting Checks for Reproducible Geospatial Pipelines",
+  "creators": [{"name": "Voss, Elena M.", "affiliation": "FastMesh Research Collective", "orcid": "0009-0005-8592-4767"}],
+  "description": "Working note proposing six minimum reporting checks for small computational geospatial pipelines: CRS declaration, nodata handling, temporal alignment, units and denominators, deterministic environment, and data/code availability. Includes a small reference checklist. Not peer reviewed.",
+  "keywords": ["reproducibility", "geospatial data", "research software", "reporting checklist", "open science"],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "language": "eng",
+  "version": "1.0",
+  "notes": "Internal validation artifact for a synthetic independent-researcher persona; working paper, not peer reviewed."
+}
